@@ -12,8 +12,18 @@
     <p>Step 1: Download the USDZ file. <br> Step 2: Go to the Online View: https://www.usdz-viewer.net/ <br> Step 3: Upload the USDZ file to view! </p>    <p><a href="ElissaCard2.usdz">Elissa Card</a></p>
 
 
-    <p><model-viewer camera-controls src="ElissaCard2.usdz">
-                </model-viewer></p>
+    <p><model-viewer src="Elissa Card 3_usdz.glb" ar ar-modes="scene-viewer webxr quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
+</p>
 
 </body>
 </html>
